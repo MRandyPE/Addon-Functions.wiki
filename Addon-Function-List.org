@@ -1,0 +1,7 @@
+This is a list of some of the functions available for use in BlockLauncher Addon Mods.  
+
+* List
+
+|Function|On the wiki|Parameters|Returns|Mangled version|
+|--------+-----------+----------+-------+---------------|
+|Mob_setTarget|Yes|NativeEntity attacker, NativeEntity victim|Don't Know|"_ZN3Mob9setTargetEPS_"|
