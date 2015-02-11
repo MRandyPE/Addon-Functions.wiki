@@ -15,3 +15,4 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
 |Level::explode|No|void*, void*, float, float, float|Don't Know|_ZN5Level7explodeEP6|
+|Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
