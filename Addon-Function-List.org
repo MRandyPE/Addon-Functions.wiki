@@ -4,6 +4,9 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
+|Mob_setSharedFlag|Yes|NativeEntity entity, int, bool|Don't Know|_ZN3Mob13setSharedFlagEib|
+|Mob_setSize|Yes|NativeEntity entity, float x, float y|Don't Know|_ZN3Mob7setSizeEff|
 |Mob_setSneaking|Yes|NativeEntity entity, bool|Don't Know|_ZN3Mob11setSneakingEb|
 |Mob_setSpeed|Yes|NativeEntity entity, float speed|Don't Know|_ZN3Mob8setSpeedEf|
 |Mob_setTarget|Yes|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
+|Mob_setYHeadRot|Yes|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
