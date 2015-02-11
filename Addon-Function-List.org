@@ -4,4 +4,5 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
+|Mob_setSpeed|Yes|NativeEntity enitity, float speed|Don't Know|_ZN3Mob8setSpeedEf|
 |Mob_setTarget|Yes|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
