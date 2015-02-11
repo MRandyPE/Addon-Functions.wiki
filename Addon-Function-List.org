@@ -4,5 +4,6 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
+|Mob_setSneaking|Yes|NativeEntity entity, bool|Don't Know|_ZN3Mob11setSneakingEb|
 |Mob_setSpeed|Yes|NativeEntity entity, float speed|Don't Know|_ZN3Mob8setSpeedEf|
 |Mob_setTarget|Yes|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
