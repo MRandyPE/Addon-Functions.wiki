@@ -10,3 +10,4 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob_setSpeed|Yes|NativeEntity entity, float speed|Don't Know|_ZN3Mob8setSpeedEf|
 |Mob_setTarget|Yes|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
 |Mob_setYHeadRot|Yes|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
+|Mob_setYya|Yes|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
