@@ -4,7 +4,8 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
-|Mob::setLastHurtByMob|No|
+|Mob::setJumping|No|NativeEntity entity, bool|Don't Know|_ZN3Mob10setJumpingEb|
+|Mob::setLastHurtByMob|No|NativeEntity victim, NativeEntity attacker??|Don't Know|_ZN3Mob16setLastHurtByMobEPS_|
 |Mob::setLastHurtMob|No|NativeEntity mob, NativeEntity entity|Don't Know|_ZN3Mob14setLastHurtMobEP6Entity|
 |Mob::setSharedFlag|No|NativeEntity entity, int, bool|Don't Know|_ZN3Mob13setSharedFlagEib|
 |Mob::setSize|No|NativeEntity entity, float x, float y|Don't Know|_ZN3Mob7setSizeEff|
