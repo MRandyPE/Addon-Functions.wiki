@@ -4,7 +4,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
-|EnderMan::getCarryingBlock|No|NativeEntity enderman|Don't know|_ZN8EnderMan16getCarryingBlockEv|
+|EnderMan::getCarryingBlock|No|NativeEntity enderman|Tile ID|_ZN8EnderMan16getCarryingBlockEv|
 |EnderMan::setCreepy|No|NativeEntity enderman, bool|Don't Know|_ZN8EnderMan9setCreepyEb|
 |EnderMan::teleport|No|NativeEntity enderman, float x, float y, float z|Don't Know|_ZN8EnderMan8teleportEfff|
 |EnderMan::teleportTowards|No|NativeEntity enderman, NativeEntity entity|Don't Know|_ZN8EnderMan15teleportTowardsEP6Entity|
