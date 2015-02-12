@@ -17,3 +17,4 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setTarget|No|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
+|TileSource::getTile|No|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
