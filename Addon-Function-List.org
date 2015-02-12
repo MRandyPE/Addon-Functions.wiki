@@ -4,6 +4,9 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
+|EnderMan::setCreepy|No|NativeEntity enderman, bool|Don't Know|_ZN8EnderMan9setCreepyEb|
+|EnderMan::teleport|No|NativeEntity enderman, float x, float y, float z|Don't Know|_ZN8EnderMan8teleportEfff|
+|EnderMan::teleportTowards|No|NativeEntity enderman, NativeEntity entity|Don't Know|_ZN8EnderMan15teleportTowardsEP6Entity|
 |Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
 |Level::addPlayer|No|Level*, Player*|Don't Know|_ZN5Level9addPlayerEP6Player|
 |Level::explode|No|void*, void*, float, float, float|Don't Know|_ZN5Level7explodeEP6|
