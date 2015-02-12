@@ -7,6 +7,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
 |Level::addPlayer|No|Level*, Player*|Don't Know|_ZN5Level9addPlayerEP6Player|
 |Level::explode|No|void*, void*, float, float, float|Don't Know|_ZN5Level7explodeEP6|
+|Level::setNightMode|No|Level*, bool|Don't Know|_ZN5Level12setNightModeEb|
 |Mob::setJumping|No|NativeEntity entity, bool|Don't Know|_ZN3Mob10setJumpingEb|
 |Mob::setLastHurtByMob|No|NativeEntity victim, NativeEntity attacker??|Don't Know|_ZN3Mob16setLastHurtByMobEPS_|
 |Mob::setLastHurtMob|No|NativeEntity mob, NativeEntity entity|Don't Know|_ZN3Mob14setLastHurtMobEP6Entity|
