@@ -4,6 +4,9 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
+|Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
+|Level::addPlayer|No|Level*, Player*|Don't Know|_ZN5Level9addPlayerEP6Player|
+|Level::explode|No|void*, void*, float, float, float|Don't Know|_ZN5Level7explodeEP6|
 |Mob::setJumping|No|NativeEntity entity, bool|Don't Know|_ZN3Mob10setJumpingEb|
 |Mob::setLastHurtByMob|No|NativeEntity victim, NativeEntity attacker??|Don't Know|_ZN3Mob16setLastHurtByMobEPS_|
 |Mob::setLastHurtMob|No|NativeEntity mob, NativeEntity entity|Don't Know|_ZN3Mob14setLastHurtMobEP6Entity|
@@ -14,5 +17,3 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setTarget|No|NativeEntity attacker, NativeEntity victim|Don't Know|_ZN3Mob9setTargetEPS_|
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
-|Level::explode|No|void*, void*, float, float, float|Don't Know|_ZN5Level7explodeEP6|
-|Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
