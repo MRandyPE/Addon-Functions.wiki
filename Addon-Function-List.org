@@ -1,5 +1,7 @@
 This is a list of some of the functions available for use in BlockLauncher Addon Mods.  
 
+#Contents
+###[Level Functions] (https://github.com/MRandyPE/Addon-Functions/Addon Function List/#level-functions-1)
 * List
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
