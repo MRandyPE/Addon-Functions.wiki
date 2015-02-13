@@ -28,5 +28,5 @@
 |TileSource::getTile|No|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
 
 * Level
-**Level::explode
+** Level::explode
 Creates an explosion at the specified coordinates
