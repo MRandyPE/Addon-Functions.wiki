@@ -31,9 +31,9 @@
 ** Level::explode
 Creates an explosion at the specified coordinates
 
-**Level::setNightMode
+** Level::setNightMode
 Sets the time to night. 
 *Bool specifies if it is night mode or not
 
-**Level::getSeaLevel
+** Level::getSeaLevel
 Returns the sea level
