@@ -11,8 +11,8 @@
 |Item::setDescriptionId|No|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
 |Level::addPlayer|No|Level*, Player*|Don't Know|_ZN5Level9addPlayerEP6Player|
 |Level::explode|Yes|void*, void*, float, float, float|Nothing|_ZN5Level7explodeEP6|
-|Level::setNightMode|No|Level*, bool|Don't Know|_ZN5Level12setNightModeEb|
-|Level::getSeaLevel|No|nothing|Sea level|_ZN5Level11getSeaLevel|
+|Level::setNightMode|yes|Level*, bool|Don't Know|_ZN5Level12setNightModeEb|
+|Level::getSeaLevel|yes|nothing|Sea level|_ZN5Level11getSeaLevel|
 |Level::getPlayerNames|No|nothing|List of names on the server|_ZN5Level14getPlayerNames|
 |Level::savePlayers|No|nothing|nothing|_ZN5Level11savePlayers|
 |Mob::setJumping|No|NativeEntity entity, bool|Don't Know|_ZN3Mob10setJumpingEb|
@@ -30,3 +30,10 @@
 * Level
 ** Level::explode
 Creates an explosion at the specified coordinates
+
+**Level::setNightMode
+Sets the time to night. 
+*Bool specifies if it is night mode or not
+
+**Level::getSeaLevel
+Returns the sea level
