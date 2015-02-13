@@ -1,4 +1,4 @@
-This is a list of some of the functions available for use in BlockLauncher Addon Mods.  
+**This is a list of some of the functions available for use in BlockLauncher Addon Mods.  
 
 * List
 
@@ -26,3 +26,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
 |TileSource::getTile|No|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
+
+* Level
+**Level::explode
+Creates an explosion at the specified coordinates
