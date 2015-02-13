@@ -13,7 +13,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Level::explode|No|void*, void*, float, float, float|Nothing|_ZN5Level7explodeEP6|
 |Level::setNightMode|No|Level*, bool|Don't Know|_ZN5Level12setNightModeEb|
 |Level::getSeaLevel|No|nothing|Sea level|_ZN5Level11getSeaLevel|
-|Level::getPlayerNames|No|nationaList of names on the server||_ZN5Level14getPlayerNames|
+|Level::getPlayerNames|No|nothing|List of names on the server||_ZN5Level14getPlayerNames|
 |Mob::setJumping|No|NativeEntity entity, bool|Don't Know|_ZN3Mob10setJumpingEb|
 |Mob::setLastHurtByMob|No|NativeEntity victim, NativeEntity attacker??|Don't Know|_ZN3Mob16setLastHurtByMobEPS_|
 |Mob::setLastHurtMob|No|NativeEntity mob, NativeEntity entity|Don't Know|_ZN3Mob14setLastHurtMobEP6Entity|
