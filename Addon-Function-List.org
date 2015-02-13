@@ -28,5 +28,5 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |TileSource::getTile|No|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
 
 * Level functions
-###Level::explode
+####Level::explode
 Used to create an explosion at the specified coordinates
