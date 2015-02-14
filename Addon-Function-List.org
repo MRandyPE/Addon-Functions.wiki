@@ -43,3 +43,7 @@ Returns the names of the players currently on the server
 * TileSource
 *** TileSource::getTile
 Gets the block id at the coordinates specified in the three floats
+
+* Item
+*** Item::setDescriptionId
+Sets the description id for the specified item
