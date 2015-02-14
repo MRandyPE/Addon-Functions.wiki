@@ -10,6 +10,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |EnderMan::teleportTowards|No|NativeEntity enderman, NativeEntity entity|Don't Know|_ZN8EnderMan15teleportTowardsEP6Entity|
 |Item::setDescriptionId|Yes|Item*, std::string const&|Don't Know|_6ZN4Item16setDescriptionIdERKSs|
 |Item:setIcon|Yes|Item*, std::string const&, int)|Don't Know|_ZN4Item7setIconERKSsi|
+|Item:setMaxStackSize|Yes|Item*, int)|Don't Know|_ZN4Item15setMaxStackSizeEi|
 |Level::addPlayer|No|Level*, Player*|Don't Know|_ZN5Level9addPlayerEP6Player|
 |Level::explode|Yes|void*, void*, float, float, float|Nothing|_ZN5Level7explodeEP6|
 |Level::setNightMode|Yes|Level*, bool|Don't Know|_ZN5Level12setNightModeEb|
@@ -51,3 +52,6 @@ Sets the description id for the specified item
 
 *** Item::setIcon
 Sets the icon for the specified item
+
+*** Item::setMaxStackSize
+Sets the maximum stack size for the specified item
