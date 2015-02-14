@@ -40,6 +40,6 @@ Returns the sea level
 *** Level::getPlayerNames
 Returns the names of the players currently on the server
 
-*TileSource
-***TileSource::getTile
+* TileSource
+*** TileSource::getTile
 Gets the block id at the coordinates specified in the three floats
