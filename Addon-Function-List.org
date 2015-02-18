@@ -36,14 +36,6 @@ Returns the Block Id of the block that a specified enderman is carrying
 *** Enderman::setCreepy
 Makes a specified enderman look creepy
 
-***Enderman::teleport
-
-Teleports a specified enderman to the specified coordinates
-
-***Enderman::teleportTowards
-
-Teleports an enderman towards another entity
-
 * Level
 *** Level::explode
 Creates an explosion at the specified coordinates
