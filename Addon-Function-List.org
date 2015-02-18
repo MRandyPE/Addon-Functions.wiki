@@ -38,6 +38,7 @@ Makes a specified enderman look creepy
 
 
 ***Enderman::teleport
+
 Teleports a specified enderman to the specified coordinates
 
 ***Enderman::teleportTowards
