@@ -30,8 +30,8 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
 |TileSource::getTile|Yes|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
 
-*Gui
-***Gui::displayClientMessage
+* Gui
+*** Gui::displayClientMessage
 Displays the std::string through the chat
 
 * Enderman
