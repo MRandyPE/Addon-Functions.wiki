@@ -29,7 +29,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
 |TileSource::getTile|Yes|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
-|ItemInstance::getDestroySpeed|No|ItemInstance *this, Tile *a2|int DestroySpeed|_ZN12ItemInstance15getDestroySpeedEP4Tile|
+|ItemInstance::getDestroySpeed|Yes|ItemInstance *this, Tile *a2|int DestroySpeed|_ZN12ItemInstance15getDestroySpeedEP4Tile|
 
 * Gui
 *** Gui::displayClientMessage
@@ -84,3 +84,8 @@ Sets a given mob to sneaking mode if the Boolean is true, disables sneaking mode
 
 *** Mob::setSpeed
 Sets a specified mob's walking speed. 
+
+* ItemInstance
+
+** ItemInstance::getDestroySpeed
+??? (Should return the time needed to destroy a block can't test atm)
