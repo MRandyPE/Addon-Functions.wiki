@@ -29,6 +29,7 @@ This is a list of some of the functions available for use in BlockLauncher Addon
 |Mob::setYHeadRot|No|NativeEntity entity, float rot|Don't Know|_ZN3Mob11setYHeadRotEf|
 |Mob::setYya|No|NativeEntity entity, float ya|Don't Know|_ZN3Mob6setYyaEf|
 |Player::drop|No|ItemInstance const*, bool|Don't know|?|
+|Tile::Tile|No|int id, std::string name, Material* material|Don't know|?|
 |TileSource::getTile|Yes|float x, float y, float z|Tile ID|_ZN10TileSource7getTileEiii|
 |ItemInstance::getDestroySpeed|Yes|ItemInstance *this, Tile *a2|int DestroySpeed|_ZN12ItemInstance15getDestroySpeedEP4Tile|
 
