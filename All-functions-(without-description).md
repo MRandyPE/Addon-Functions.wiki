@@ -1,7 +1,8 @@
+This is a list of all functions available for use in BlockLauncher Addon Mods.  
+
 * List
 
 |Function|On the wiki|Parameters|Returns|Mangled version|
-|--------+-----------+----------+-------+---------------|
 |Stopwatch::~Stopwatch|No|()|IDK|_ZN9StopwatchD2Ev|
 |Stopwatch::~Stopwatch|No|()|IDK|_ZN9StopwatchD1Ev|
 |Tile::onFertilized|No|(TileSource*, int, int, int)|IDK|_ZN4Tile12onFertilizedEP10TileSourceiii|
