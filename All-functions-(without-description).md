@@ -1,3 +1,5 @@
+* List
+
 |Function|On the wiki|Parameters|Returns|Mangled version|
 |--------+-----------+----------+-------+---------------|
 |Stopwatch::~Stopwatch|No|()|IDK|_ZN9StopwatchD2Ev|
@@ -5680,4 +5682,3 @@
 |TilePlanterItem::~TilePlanterItem|No|()|IDK|_ZN15TilePlanterItemD0Ev|
 |SeedItem::~SeedItem|No|()|IDK|_ZN8SeedItemD0Ev|
 |SaddleItem::~SaddleItem|No|()|IDK|_ZN10SaddleItemD0Ev|
-|CompassItem::~CompassItem|No|()|IDK
